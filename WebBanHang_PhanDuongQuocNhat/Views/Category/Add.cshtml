@@ -1,0 +1,27 @@
+@model WebBanHang_PhanDuongQuocNhat.Models.Category
+@{
+    ViewData["Title"] = "Add Category";
+}
+
+<h1>Add Category</h1>
+
+<form asp-action="Add" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label for="imageFile">Category Image</label>
+        <input type="file" id="imageFile" name="imageFile" class="form-control" accept="image/*" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Add</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

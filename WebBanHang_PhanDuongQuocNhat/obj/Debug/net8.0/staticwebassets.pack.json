@@ -1,0 +1,289 @@
+{
+  "Files": [
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\WebBanHang_PhanDuongQuocNhat.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebBanHang_PhanDuongQuocNhat.bundle.scp.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\42c210e0-efda-4951-8a75-66453cdb9b56.jpg",
+      "PackagePath": "staticwebassets\\images\\42c210e0-efda-4951-8a75-66453cdb9b56.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\78bc4421-ee12-47a6-bdac-2796279fe16c.jpg",
+      "PackagePath": "staticwebassets\\images\\78bc4421-ee12-47a6-bdac-2796279fe16c.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\84b9ac16-4f07-4416-a870-f937de7b4822.jpg",
+      "PackagePath": "staticwebassets\\images\\84b9ac16-4f07-4416-a870-f937de7b4822.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\9aa89845-4d83-469e-bf78-58e883c0b8be.jpg",
+      "PackagePath": "staticwebassets\\images\\9aa89845-4d83-469e-bf78-58e883c0b8be.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\b0cd2e97-18e6-4283-a40d-5578154eff30.jpg",
+      "PackagePath": "staticwebassets\\images\\b0cd2e97-18e6-4283-a40d-5578154eff30.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\images\\c18e8f10-9f1b-44b4-b6c9-fa646884e5c3.jpg",
+      "PackagePath": "staticwebassets\\images\\c18e8f10-9f1b-44b4-b6c9-fa646884e5c3.jpg"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebBanHang_PhanDuongQuocNhat.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WebBanHang_PhanDuongQuocNhat.props",
+      "PackagePath": "build\\WebBanHang_PhanDuongQuocNhat.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WebBanHang_PhanDuongQuocNhat.props",
+      "PackagePath": "buildMultiTargeting\\WebBanHang_PhanDuongQuocNhat.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WebBanHang_PhanDuongQuocNhat.props",
+      "PackagePath": "buildTransitive\\WebBanHang_PhanDuongQuocNhat.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

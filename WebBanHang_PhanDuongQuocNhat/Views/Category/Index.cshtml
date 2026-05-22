@@ -1,0 +1,60 @@
+@model IEnumerable<WebBanHang_PhanDuongQuocNhat.Models.Category>
+@{
+    ViewData["Title"] = "Categories";
+    var categories = Model?.ToList() ?? new List<WebBanHang_PhanDuongQuocNhat.Models.Category>();
+}
+
+<section class="page-intro">
+    <div>
+        <p class="section-eyebrow">Support view</p>
+        <h1 class="page-title">Categories</h1>
+        <p class="page-intro__copy">
+            Keep category information organized in a lighter companion layout that still matches the site system.
+        </p>
+    </div>
+    <a asp-action="Add" class="button-primary">Add Category</a>
+</section>
+
+@if (!categories.Any())
+{
+    <section class="empty-state">
+        <h2>No categories yet</h2>
+        <p>Create your first category to structure the catalog.</p>
+        <a asp-action="Add" class="button-primary">Create Category</a>
+    </section>
+}
+else
+{
+    <section class="category-list">
+        @foreach (var category in categories)
+        {
+            var categoryInitial = string.IsNullOrWhiteSpace(category.Name)
+                ? "C"
+                : category.Name.Substring(0, 1).ToUpperInvariant();
+
+            <article class="category-row">
+                @if (!string.IsNullOrWhiteSpace(category.ImageUrl))
+                {
+                    <img src="@category.ImageUrl" alt="@category.Name" class="category-row__image" />
+                }
+                else
+                {
+                    <div class="category-row__placeholder" aria-hidden="true">
+                        <span>@categoryInitial</span>
+                    </div>
+                }
+
+                <div class="category-row__content">
+                    <p class="category-row__label">Category #@category.Id</p>
+                    <h2>@category.Name</h2>
+                </div>
+
+                <div class="category-row__actions">
+                    <a asp-action="Display" asp-route-id="@category.Id" class="button-linkish">View</a>
+                    <a asp-action="Update" asp-route-id="@category.Id" class="button-secondary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@category.Id" class="button-danger">Delete</a>
+                </div>
+            </article>
+        }
+    </section>
+}

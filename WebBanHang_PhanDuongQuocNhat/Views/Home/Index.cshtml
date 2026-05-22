@@ -1,0 +1,66 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<section class="home-hero">
+    <div class="home-hero__content">
+        <p class="section-eyebrow">Phong cách mua sắm hiện đại</p>
+        <h1>Mua sắm dễ dàng, chọn đúng sản phẩm phù hợp cho nhu cầu mỗi ngày.</h1>
+        <p class="home-hero__lead">
+            Khám phá những sản phẩm nổi bật, mức giá hợp lý và danh mục được sắp xếp rõ ràng để bạn tìm kiếm nhanh hơn,
+            mua sắm thuận tiện hơn và có trải nghiệm trực quan hơn trên mọi thiết bị.
+        </p>
+        <div class="home-hero__actions">
+            <a asp-controller="Product" asp-action="Index" class="button-primary">Khám phá sản phẩm</a>
+            <a asp-controller="Category" asp-action="Index" class="button-secondary">Xem danh mục</a>
+        </div>
+    </div>
+
+    <div class="home-hero__panel" aria-hidden="true">
+        <div class="home-hero__metric">
+            <span class="home-hero__metric-value">Mua sắm</span>
+            <span class="home-hero__metric-label">Tinh gọn + hiện đại</span>
+        </div>
+        <div class="home-hero__swatch-grid">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</section>
+
+<section class="feature-grid">
+    <article class="feature-card">
+        <h2>Sản phẩm nổi bật</h2>
+        <p>Danh sách sản phẩm được trình bày trực quan với hình ảnh rõ ràng, giá dễ nhìn và thông tin cô đọng.</p>
+    </article>
+    <article class="feature-card">
+        <h2>Danh mục rõ ràng</h2>
+        <p>Dễ dàng duyệt theo từng nhóm sản phẩm để bạn tìm đúng thứ mình cần mà không mất nhiều thời gian.</p>
+    </article>
+    <article class="feature-card">
+        <h2>Trải nghiệm thuận tiện</h2>
+        <p>Giao diện ấm, hiện đại và thân thiện giúp hành trình xem hàng, chọn hàng và tham khảo thông tin mượt mà hơn.</p>
+    </article>
+</section>
+
+<section class="quick-entry">
+    <div class="section-heading">
+        <p class="section-eyebrow">Lối vào nhanh</p>
+        <h2>Đi thẳng đến khu vực bạn muốn khám phá.</h2>
+    </div>
+
+    <div class="quick-entry__grid">
+        <a asp-controller="Product" asp-action="Index" class="quick-entry__card">
+            <span class="quick-entry__label">Ưu tiên hàng đầu</span>
+            <strong>Sản phẩm</strong>
+            <p>Xem toàn bộ sản phẩm với bố cục thẻ hiện đại, dễ theo dõi và dễ lựa chọn.</p>
+        </a>
+        <a asp-controller="Category" asp-action="Index" class="quick-entry__card">
+            <span class="quick-entry__label">Khám phá theo nhóm</span>
+            <strong>Danh mục</strong>
+            <p>Duyệt nhanh các nhóm sản phẩm để tìm đúng nhu cầu theo từng phân loại.</p>
+        </a>
+    </div>
+</section>

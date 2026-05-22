@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - WebBanHang_PhanDuongQuocNhat</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebBanHang_PhanDuongQuocNhat.styles.css" asp-append-version="true" />
+</head>
+<body class="site-shell">
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg site-nav">
+            <div class="container site-container">
+                <a class="site-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <span class="site-brand__eyebrow">Mua sắm mỗi ngày</span>
+                    <span class="site-brand__name">WebBanHang_PhanDuongQuocNhat</span>
+                </a>
+
+                <button class="navbar-toggler site-nav__toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+                        aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="siteNav">
+                    <ul class="navbar-nav ms-auto site-nav__links">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Product" asp-action="Index">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Category" asp-action="Index">Danh mục</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <div class="container site-container">
+            @RenderBody()
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-container">
+            <div class="site-footer__content">
+                <section class="site-footer__column site-footer__column--brand">
+                    <p class="site-footer__eyebrow">Mua sắm trực tuyến</p>
+                    <p class="site-footer__text">
+                        Không gian mua sắm được trình bày hiện đại, dễ theo dõi và phù hợp để khám phá sản phẩm mỗi ngày.
+                    </p>
+                </section>
+
+                <section class="site-footer__column">
+                    <h3>Khám phá</h3>
+                    <a asp-area="" asp-controller="Home" asp-action="Index" class="site-footer__link">Trang chủ</a>
+                    <a asp-area="" asp-controller="Product" asp-action="Index" class="site-footer__link">Sản phẩm</a>
+                    <a asp-area="" asp-controller="Category" asp-action="Index" class="site-footer__link">Danh mục</a>
+                </section>
+
+                <section class="site-footer__column">
+                    <h3>Hỗ trợ</h3>
+                    <a asp-area="" asp-controller="Home" asp-action="Privacy" class="site-footer__link">Chính sách riêng tư</a>
+                    <span class="site-footer__meta">Mua sắm dễ dàng</span>
+                    <span class="site-footer__meta">Giao diện thân thiện</span>
+                </section>
+
+                <section class="site-footer__column">
+                    <h3>Liên hệ</h3>
+                    <span class="site-footer__meta">Email: sales@webbanhang.vn</span>
+                    <span class="site-footer__meta">Hotline: 0123 456 789</span>
+                    <span class="site-footer__meta">Phục vụ mỗi ngày</span>
+                </section>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p class="site-footer__copy">&copy; 2026 - WebBanHang_PhanDuongQuocNhat</p>
+                <span class="site-footer__meta">Thiết kế theo phong cách bán hàng hiện đại</span>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
