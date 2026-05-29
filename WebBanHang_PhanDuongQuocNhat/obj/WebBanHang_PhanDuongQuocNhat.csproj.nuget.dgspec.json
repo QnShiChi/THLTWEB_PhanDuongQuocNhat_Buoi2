@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj": {}
+    "M:\\THLTWEB_PhanDuongQuocNhat_Buoi2\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj": {}
   },
   "projects": {
-    "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj": {
+    "M:\\THLTWEB_PhanDuongQuocNhat_Buoi2\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj",
+        "projectUniqueName": "M:\\THLTWEB_PhanDuongQuocNhat_Buoi2\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj",
         "projectName": "WebBanHang_PhanDuongQuocNhat",
-        "projectPath": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj",
+        "projectPath": "M:\\THLTWEB_PhanDuongQuocNhat_Buoi2\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat.csproj",
         "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
-        "outputPath": "M:\\PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\WebBanHang_PhanDuongQuocNhat\\obj\\",
+        "outputPath": "M:\\THLTWEB_PhanDuongQuocNhat_Buoi2\\WebBanHang_PhanDuongQuocNhat\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -45,6 +45,16 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[8.0.23, )"

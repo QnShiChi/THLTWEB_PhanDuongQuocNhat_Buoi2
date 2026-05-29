@@ -1,0 +1,54 @@
+@model IEnumerable<Product>
+@{
+    Layout = "_DashboardLayout";
+    ViewData["Title"] = "Manage Products";
+    var products = Model?.ToList() ?? new List<Product>();
+}
+
+<section class="page-intro">
+    <div>
+        <p class="section-eyebrow">Dashboard</p>
+        <h1 class="page-title">Products</h1>
+        <p class="page-intro__copy">Quản lý danh sách sản phẩm và ảnh sản phẩm.</p>
+    </div>
+    <a asp-action="Add" class="button-primary">Add Product</a>
+</section>
+
+@if (!products.Any())
+{
+    <section class="empty-state">
+        <h2>Chưa có sản phẩm</h2>
+        <p>Thêm sản phẩm đầu tiên để bắt đầu quản lý catalog.</p>
+        <a asp-action="Add" class="button-primary">Create Product</a>
+    </section>
+}
+else
+{
+    <section class="product-grid">
+        @foreach (var product in products)
+        {
+            <article class="product-card">
+                @if (!string.IsNullOrWhiteSpace(product.ImageUrl))
+                {
+                    <img src="@product.ImageUrl" alt="@product.Name" class="product-card__image" />
+                }
+                else
+                {
+                    <div class="product-card__placeholder"><span>P</span></div>
+                }
+                <div class="product-card__body">
+                    <div class="product-card__header">
+                        <h2>@product.Name</h2>
+                        <p class="product-card__price">@product.Price.ToString("C")</p>
+                    </div>
+                    <p class="product-card__description">@(string.IsNullOrWhiteSpace(product.Description) ? "No description available." : product.Description)</p>
+                </div>
+                <div class="product-card__actions">
+                    <a asp-controller="Product" asp-action="Display" asp-route-id="@product.Id" class="button-linkish">View</a>
+                    <a asp-action="Update" asp-route-id="@product.Id" class="button-secondary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@product.Id" class="button-danger">Delete</a>
+                </div>
+            </article>
+        }
+    </section>
+}

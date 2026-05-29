@@ -1,66 +1,107 @@
+@model WebBanHang_PhanDuongQuocNhat.Models.ViewModels.HomeIndexViewModel
 @{
     ViewData["Title"] = "Trang chủ";
 }
 
-<section class="home-hero">
-    <div class="home-hero__content">
-        <p class="section-eyebrow">Phong cách mua sắm hiện đại</p>
-        <h1>Mua sắm dễ dàng, chọn đúng sản phẩm phù hợp cho nhu cầu mỗi ngày.</h1>
-        <p class="home-hero__lead">
-            Khám phá những sản phẩm nổi bật, mức giá hợp lý và danh mục được sắp xếp rõ ràng để bạn tìm kiếm nhanh hơn,
-            mua sắm thuận tiện hơn và có trải nghiệm trực quan hơn trên mọi thiết bị.
-        </p>
-        <div class="home-hero__actions">
-            <a asp-controller="Product" asp-action="Index" class="button-primary">Khám phá sản phẩm</a>
-            <a asp-controller="Category" asp-action="Index" class="button-secondary">Xem danh mục</a>
-        </div>
-    </div>
+@if (Model.Banners.Any())
+{
+    <section class="home-banner mb-5">
+        <div id="homeBannerCarousel" class="carousel slide" data-bs-ride="carousel">
+            @if (Model.Banners.Count > 1)
+            {
+                <div class="carousel-indicators">
+                    @for (var i = 0; i < Model.Banners.Count; i++)
+                    {
+                        <button type="button"
+                                data-bs-target="#homeBannerCarousel"
+                                data-bs-slide-to="@i"
+                                class="@(i == 0 ? "active" : null)"
+                                aria-current="@(i == 0 ? "true" : "false")"
+                                aria-label="Slide @(i + 1)"></button>
+                    }
+                </div>
+            }
 
-    <div class="home-hero__panel" aria-hidden="true">
-        <div class="home-hero__metric">
-            <span class="home-hero__metric-value">Mua sắm</span>
-            <span class="home-hero__metric-label">Tinh gọn + hiện đại</span>
+            <div class="carousel-inner home-banner__inner rounded-4">
+                @for (var i = 0; i < Model.Banners.Count; i++)
+                {
+                    var banner = Model.Banners[i];
+                    <div class="carousel-item @(i == 0 ? "active" : null)">
+                        <div class="home-banner__slide">
+                            <img src="@banner.ImageUrl" alt="@banner.Title" class="home-banner__image" />
+                            <div class="home-banner__overlay">
+                                <p class="section-eyebrow">Featured Banner</p>
+                                <h1>@banner.Title</h1>
+                                @if (!string.IsNullOrWhiteSpace(banner.Subtitle))
+                                {
+                                    <p>@banner.Subtitle</p>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(banner.LinkUrl))
+                                {
+                                    <a href="@banner.LinkUrl" class="button-primary">Explore</a>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            @if (Model.Banners.Count > 1)
+            {
+                <button class="carousel-control-prev product-carousel-control" type="button" data-bs-target="#homeBannerCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next product-carousel-control" type="button" data-bs-target="#homeBannerCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            }
         </div>
-        <div class="home-hero__swatch-grid">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    </section>
+}
+
+<section class="page-intro">
+    <div>
+        <p class="section-eyebrow">Storefront</p>
+        <h2 class="page-title">All Products</h2>
+        <p class="page-intro__copy">Browse the full product catalog directly from the home page.</p>
     </div>
+    <a asp-controller="Product" asp-action="Index" class="button-secondary">View Product Catalog</a>
 </section>
 
-<section class="feature-grid">
-    <article class="feature-card">
-        <h2>Sản phẩm nổi bật</h2>
-        <p>Danh sách sản phẩm được trình bày trực quan với hình ảnh rõ ràng, giá dễ nhìn và thông tin cô đọng.</p>
-    </article>
-    <article class="feature-card">
-        <h2>Danh mục rõ ràng</h2>
-        <p>Dễ dàng duyệt theo từng nhóm sản phẩm để bạn tìm đúng thứ mình cần mà không mất nhiều thời gian.</p>
-    </article>
-    <article class="feature-card">
-        <h2>Trải nghiệm thuận tiện</h2>
-        <p>Giao diện ấm, hiện đại và thân thiện giúp hành trình xem hàng, chọn hàng và tham khảo thông tin mượt mà hơn.</p>
-    </article>
-</section>
-
-<section class="quick-entry">
-    <div class="section-heading">
-        <p class="section-eyebrow">Lối vào nhanh</p>
-        <h2>Đi thẳng đến khu vực bạn muốn khám phá.</h2>
-    </div>
-
-    <div class="quick-entry__grid">
-        <a asp-controller="Product" asp-action="Index" class="quick-entry__card">
-            <span class="quick-entry__label">Ưu tiên hàng đầu</span>
-            <strong>Sản phẩm</strong>
-            <p>Xem toàn bộ sản phẩm với bố cục thẻ hiện đại, dễ theo dõi và dễ lựa chọn.</p>
-        </a>
-        <a asp-controller="Category" asp-action="Index" class="quick-entry__card">
-            <span class="quick-entry__label">Khám phá theo nhóm</span>
-            <strong>Danh mục</strong>
-            <p>Duyệt nhanh các nhóm sản phẩm để tìm đúng nhu cầu theo từng phân loại.</p>
-        </a>
-    </div>
-</section>
+@if (!Model.Products.Any())
+{
+    <section class="empty-state">
+        <h2>Chưa có sản phẩm</h2>
+        <p>Danh sách sản phẩm sẽ xuất hiện ở đây khi bạn thêm dữ liệu trong dashboard.</p>
+    </section>
+}
+else
+{
+    <section class="product-grid">
+        @foreach (var product in Model.Products)
+        {
+            <article class="product-card">
+                @if (!string.IsNullOrWhiteSpace(product.ImageUrl))
+                {
+                    <img src="@product.ImageUrl" alt="@product.Name" class="product-card__image" />
+                }
+                else
+                {
+                    <div class="product-card__placeholder"><span>P</span></div>
+                }
+                <div class="product-card__body">
+                    <div class="product-card__header">
+                        <h2>@product.Name</h2>
+                        <p class="product-card__price">@product.Price.ToString("C")</p>
+                    </div>
+                    <p class="product-card__description">@(string.IsNullOrWhiteSpace(product.Description) ? "No description available." : product.Description)</p>
+                </div>
+                <div class="product-card__actions">
+                    <a asp-controller="Product" asp-action="Display" asp-route-id="@product.Id" class="button-linkish">View Details</a>
+                </div>
+            </article>
+        }
+    </section>
+}

@@ -6,21 +6,17 @@
 
 <section class="page-intro">
     <div>
-        <p class="section-eyebrow">Support view</p>
+        <p class="section-eyebrow">Browse</p>
         <h1 class="page-title">Categories</h1>
-        <p class="page-intro__copy">
-            Keep category information organized in a lighter companion layout that still matches the site system.
-        </p>
+        <p class="page-intro__copy">Explore product groups without management actions on the public site.</p>
     </div>
-    <a asp-action="Add" class="button-primary">Add Category</a>
 </section>
 
 @if (!categories.Any())
 {
     <section class="empty-state">
-        <h2>No categories yet</h2>
-        <p>Create your first category to structure the catalog.</p>
-        <a asp-action="Add" class="button-primary">Create Category</a>
+        <h2>Chưa có category</h2>
+        <p>Danh mục sẽ xuất hiện ở đây khi bạn thêm dữ liệu trong dashboard.</p>
     </section>
 }
 else
@@ -28,10 +24,6 @@ else
     <section class="category-list">
         @foreach (var category in categories)
         {
-            var categoryInitial = string.IsNullOrWhiteSpace(category.Name)
-                ? "C"
-                : category.Name.Substring(0, 1).ToUpperInvariant();
-
             <article class="category-row">
                 @if (!string.IsNullOrWhiteSpace(category.ImageUrl))
                 {
@@ -40,7 +32,7 @@ else
                 else
                 {
                     <div class="category-row__placeholder" aria-hidden="true">
-                        <span>@categoryInitial</span>
+                        <span>@(string.IsNullOrWhiteSpace(category.Name) ? "C" : category.Name.Substring(0, 1).ToUpperInvariant())</span>
                     </div>
                 }
 
@@ -51,8 +43,6 @@ else
 
                 <div class="category-row__actions">
                     <a asp-action="Display" asp-route-id="@category.Id" class="button-linkish">View</a>
-                    <a asp-action="Update" asp-route-id="@category.Id" class="button-secondary">Edit</a>
-                    <a asp-action="Delete" asp-route-id="@category.Id" class="button-danger">Delete</a>
                 </div>
             </article>
         }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebBanHang_PhanDuongQuocNhat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66119d7da28d184f5f9e7350f7a70919b6e2bc56")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebBanHang_PhanDuongQuocNhat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebBanHang_PhanDuongQuocNhat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

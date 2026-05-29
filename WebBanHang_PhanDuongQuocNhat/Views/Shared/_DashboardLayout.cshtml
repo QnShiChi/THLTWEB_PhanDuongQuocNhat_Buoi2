@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Dashboard</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebBanHang_PhanDuongQuocNhat.styles.css" asp-append-version="true" />
+</head>
+<body class="dashboard-shell">
+    <header class="dashboard-header">
+        <div class="container dashboard-container">
+            <a asp-controller="Dashboard" asp-action="Index" class="dashboard-brand">Dashboard</a>
+            <nav class="dashboard-nav">
+                <a asp-controller="DashboardProduct" asp-action="Index">Products</a>
+                <a asp-controller="DashboardCategory" asp-action="Index">Categories</a>
+                <a asp-controller="DashboardBanner" asp-action="Index">Banners</a>
+                <a asp-controller="Home" asp-action="Index">Storefront</a>
+            </nav>
+        </div>
+    </header>
+    <main class="dashboard-main">
+        <div class="container dashboard-container">
+            @RenderBody()
+        </div>
+    </main>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

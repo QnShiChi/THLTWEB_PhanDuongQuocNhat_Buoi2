@@ -1,0 +1,55 @@
+@model IEnumerable<WebBanHang_PhanDuongQuocNhat.Models.Banner>
+@{
+    Layout = "_DashboardLayout";
+    ViewData["Title"] = "Manage Banners";
+    var banners = Model?.ToList() ?? new List<WebBanHang_PhanDuongQuocNhat.Models.Banner>();
+}
+
+<section class="page-intro">
+    <div>
+        <p class="section-eyebrow">Dashboard</p>
+        <h1 class="page-title">Banners</h1>
+        <p class="page-intro__copy">Quản lý banner carousel ở trang chủ.</p>
+    </div>
+    <a asp-action="Add" class="button-primary">Add Banner</a>
+</section>
+
+@if (!banners.Any())
+{
+    <section class="empty-state">
+        <h2>Chưa có banner</h2>
+        <p>Thêm banner đầu tiên để hiển thị ở trang chủ.</p>
+        <a asp-action="Add" class="button-primary">Create Banner</a>
+    </section>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped align-middle bg-white shadow-sm">
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Title</th>
+                    <th>Order</th>
+                    <th>Active</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var banner in banners)
+            {
+                <tr>
+                    <td><img src="@banner.ImageUrl" alt="@banner.Title" style="width: 120px; height: 64px; object-fit: cover;" /></td>
+                    <td>@banner.Title</td>
+                    <td>@banner.DisplayOrder</td>
+                    <td>@(banner.IsActive ? "Yes" : "No")</td>
+                    <td class="text-end">
+                        <a asp-action="Update" asp-route-id="@banner.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@banner.Id" class="btn btn-outline-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+}

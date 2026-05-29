@@ -1,0 +1,26 @@
+@{
+    Layout = "_DashboardLayout";
+    ViewData["Title"] = "Dashboard";
+}
+
+<section class="dashboard-intro">
+    <div>
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-intro__copy">Quản lý sản phẩm, danh mục và banner từ một khu riêng biệt.</p>
+    </div>
+</section>
+
+<section class="dashboard-grid">
+    <a asp-controller="DashboardProduct" asp-action="Index" class="dashboard-card">
+        <strong>Products</strong>
+        <p>Thêm, sửa, xóa sản phẩm và quản lý ảnh của sản phẩm.</p>
+    </a>
+    <a asp-controller="DashboardCategory" asp-action="Index" class="dashboard-card">
+        <strong>Categories</strong>
+        <p>Quản lý danh mục và ảnh danh mục.</p>
+    </a>
+    <a asp-controller="DashboardBanner" asp-action="Index" class="dashboard-card">
+        <strong>Banners</strong>
+        <p>Quản lý banner hiển thị ở trang chủ.</p>
+    </a>
+</section>

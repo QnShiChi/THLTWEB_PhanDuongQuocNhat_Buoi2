@@ -1,31 +1,42 @@
-@model IEnumerable<Product>
+@model WebBanHang_PhanDuongQuocNhat.Models.ViewModels.ProductIndexViewModel
 @{
     ViewData["Title"] = "Products";
-    var products = Model?.ToList() ?? new List<Product>();
+    var products = Model.Products ?? new List<Product>();
 }
 
 <section class="page-intro">
     <div>
-        <p class="section-eyebrow">Primary focus</p>
+        <p class="section-eyebrow">Catalog</p>
         <h1 class="page-title">Products</h1>
-        <p class="page-intro__copy">
-            Review product content, pricing, and descriptions in a more refined management view.
-        </p>
+        <p class="page-intro__copy">Browse products and filter them by category.</p>
     </div>
-    <a asp-action="Add" class="button-primary">Add Product</a>
 </section>
 
-<section class="page-toolbar">
-    <p class="page-toolbar__meta">@products.Count item(s) in catalog</p>
-    <span class="page-toolbar__badge">Grid view</span>
-</section>
+<form method="get" class="storefront-filter mb-4">
+    <div class="storefront-filter__group">
+        <label for="categoryId" class="form-label mb-1">Category</label>
+        <select id="categoryId" name="categoryId" class="form-select" onchange="this.form.submit()">
+            <option value="">Tất cả danh mục</option>
+            @foreach (var category in Model.Categories)
+            {
+                if (Model.SelectedCategoryId == category.Id)
+                {
+                    <option value="@category.Id" selected>@category.Name</option>
+                }
+                else
+                {
+                    <option value="@category.Id">@category.Name</option>
+                }
+            }
+        </select>
+    </div>
+</form>
 
 @if (!products.Any())
 {
     <section class="empty-state">
-        <h2>No products yet</h2>
-        <p>Add your first product to start building the catalog.</p>
-        <a asp-action="Add" class="button-primary">Create Product</a>
+        <h2>Chưa có sản phẩm</h2>
+        <p>Không có sản phẩm phù hợp với bộ lọc hiện tại.</p>
     </section>
 }
 else
@@ -33,10 +44,6 @@ else
     <section class="product-grid">
         @foreach (var product in products)
         {
-            var productInitial = string.IsNullOrWhiteSpace(product.Name)
-                ? "P"
-                : product.Name.Substring(0, 1).ToUpperInvariant();
-
             <article class="product-card">
                 @if (!string.IsNullOrWhiteSpace(product.ImageUrl))
                 {
@@ -44,9 +51,7 @@ else
                 }
                 else
                 {
-                    <div class="product-card__placeholder" aria-hidden="true">
-                        <span>@productInitial</span>
-                    </div>
+                    <div class="product-card__placeholder"><span>P</span></div>
                 }
 
                 <div class="product-card__body">
@@ -62,8 +67,6 @@ else
 
                 <div class="product-card__actions">
                     <a asp-action="Display" asp-route-id="@product.Id" class="button-linkish">View</a>
-                    <a asp-action="Update" asp-route-id="@product.Id" class="button-secondary">Edit</a>
-                    <a asp-action="Delete" asp-route-id="@product.Id" class="button-danger">Delete</a>
                 </div>
             </article>
         }

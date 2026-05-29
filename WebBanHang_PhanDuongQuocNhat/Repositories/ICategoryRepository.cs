@@ -1,13 +1,14 @@
-﻿using WebBanHang_PhanDuongQuocNhat.Models;
+using WebBanHang_PhanDuongQuocNhat.Models;
 
 namespace WebBanHang_PhanDuongQuocNhat.Repositories
 {
     public interface ICategoryRepository
     {
-        IEnumerable<Category> GetAllCategories();
-        Category? GetById(int id);
-        void Add(Category category);
-        void Update(Category category);
-        void Delete(int id);
+        Task<IEnumerable<Category>> GetAllAsync();
+        Task<Category?> GetByIdAsync(int id);
+        Task AddAsync(Category category);
+        Task UpdateAsync(Category category);
+        Task DeleteAsync(int id);
+        Task<bool> HasProductsAsync(int categoryId);
     }
 }

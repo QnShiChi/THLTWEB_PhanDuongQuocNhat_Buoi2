@@ -1,0 +1,53 @@
+@model IEnumerable<WebBanHang_PhanDuongQuocNhat.Models.Category>
+@{
+    Layout = "_DashboardLayout";
+    ViewData["Title"] = "Manage Categories";
+    var categories = Model?.ToList() ?? new List<WebBanHang_PhanDuongQuocNhat.Models.Category>();
+}
+
+<section class="page-intro">
+    <div>
+        <p class="section-eyebrow">Dashboard</p>
+        <h1 class="page-title">Categories</h1>
+        <p class="page-intro__copy">Quản lý danh mục dùng trong storefront.</p>
+    </div>
+    <a asp-action="Add" class="button-primary">Add Category</a>
+</section>
+
+@if (!categories.Any())
+{
+    <section class="empty-state">
+        <h2>Chưa có category</h2>
+        <p>Hãy thêm category đầu tiên để tổ chức danh mục sản phẩm.</p>
+        <a asp-action="Add" class="button-primary">Create Category</a>
+    </section>
+}
+else
+{
+    <section class="category-list">
+        @foreach (var category in categories)
+        {
+            <article class="category-row">
+                @if (!string.IsNullOrWhiteSpace(category.ImageUrl))
+                {
+                    <img src="@category.ImageUrl" alt="@category.Name" class="category-row__image" />
+                }
+                else
+                {
+                    <div class="category-row__placeholder"><span>C</span></div>
+                }
+
+                <div class="category-row__content">
+                    <p class="category-row__label">Category #@category.Id</p>
+                    <h2>@category.Name</h2>
+                </div>
+
+                <div class="category-row__actions">
+                    <a asp-controller="Category" asp-action="Display" asp-route-id="@category.Id" class="button-linkish">View</a>
+                    <a asp-action="Update" asp-route-id="@category.Id" class="button-secondary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@category.Id" class="button-danger">Delete</a>
+                </div>
+            </article>
+        }
+    </section>
+}

@@ -1,0 +1,19 @@
+@model WebBanHang_PhanDuongQuocNhat.Models.Banner
+@{
+    Layout = "_DashboardLayout";
+    ViewData["Title"] = "Delete Banner";
+}
+
+<h2>Delete Banner</h2>
+<p>Are you sure you want to delete this banner?</p>
+
+<div class="mb-3">
+    <img src="@Model.ImageUrl" alt="@Model.Title" style="width: 240px; height: 128px; object-fit: cover;" class="rounded mb-3" />
+    <div><strong>@Model.Title</strong></div>
+</div>
+
+<form asp-action="DeleteConfirmed" asp-route-id="@Model.Id" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
